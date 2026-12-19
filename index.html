@@ -1,43 +1,207 @@
+
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <!-- TODO : adaptez cette description (150 caractères environ) à votre contenu -->
-  <meta name="description" content="CartoDrone : cartographie par drone d'une parcelle, fosse pédologique, analyses du sol et outil de recommandation de cultures.">
-  <title>Accueil — CartoDrone</title>
-  <link rel="stylesheet" href="css/style.css">
-  <script src="js/script.js" defer></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <meta name="description" content="CartoDrone : cartographie des sols par drone, fosse pédologique et analyses pour mieux accompagner les agriculteurs dans leurs choix de cultures.">
+
+    <title>Accueil — CartoDrone</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
 </head>
+
 <body>
-  <header>
-    <a href="index.html">CartoDrone</a>
-    <nav aria-label="Menu principal">
-      <ul>
-        <li><a href="index.html" aria-current="page">Accueil</a></li>
-        <li><a href="pages/cartographie.html">Cartographie</a></li>
-        <li><a href="pages/fosse.html">Fosse pédologique</a></li>
-        <li><a href="pages/analyses.html">Analyses du sol</a></li>
-        <li><a href="pages/recommandation.html">Recommandation</a></li>
-        <li><a href="pages/a-propos.html">À propos</a></li>
-        <li><a href="pages/contact.html">Contact</a></li>
-      </ul>
-    </nav>
-  </header>
 
-  <main>
-    <h1>CartoDrone</h1>
+    <header>
 
-    <!-- TODO :
-      Présentez le projet et son intérêt : à quoi sert ce site, pour qui
-      (futurs élèves du cours de pédologie, agriculteurs), ce qu'on y apprend.
-      Donnez un accès direct aux trois catégories (cartographie, fosse,
-      analyses du sol) et à l'outil de recommandation.
-    -->
-  </main>
+        <a href="index.html" class="logo">
+            <span>Carto</span><span>Drone</span>
+        </a>
 
-  <footer>
-    <p>CartoDrone · Brief 3 · Décembre 2026 · <!-- TODO : votre prénom et votre nom --></p>
-  </footer>
+        <nav aria-label="Menu principal">
+            <ul>
+                <li><a href="index.html" aria-current="page">Accueil</a></li>
+                <li><a href="pages/cartographie.html">Cartographie</a></li>
+                <li><a href="pages/fosse.html">Fosse</a></li>
+                <li><a href="pages/analyses.html">Analyses</a></li>
+                <li><a href="pages/recommandation.html">Recommandation</a></li>
+                <li><a href="pages/a-propos.html">À-propos</a></li>
+                <li><a href="pages/contact.html">Contact</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+
+    <!-- CONTENU PRINCIPAL -->
+
+    <main>
+
+        <!-- BARRE LATÉRALE DES RÉSEAUX SOCIAUX -->
+
+        <aside class="reseaux-sociaux" aria-label="Réseaux sociaux">
+
+            <a href="https://www.facebook.com/share/1E67A1jhi1/" target="_blank" aria-label="Facebook">
+  <svg xmlns="http://w3.org" width="24" height="24" viewBox="0 0 24 24" fill="#C19A6B">
+    <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.469h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.469h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+  </svg>
+</a>
+
+            <a href="https://linkedin.com" target="_blank" aria-label="LinkedIn">
+  <svg xmlns="https://www.linkedin.com/company/digital-farming-school/?contentTrackingId=vFOKSkSSS6aIzBtySN1psg%3D%3D&viewName=premium-nav-upsell-text&upsellOrderOrigin=Tracking%3Av1%3Apremium_nav_upsell_text%3ANav%3AIn-Product" width="24" height="24" viewBox="0 0 24 24" fill="#C19A6B">
+    <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+  </svg>
+</a>
+
+            <a href="https://www.dfs.ci/" aria-label="Autre réseau social">
+                <img src="images/logo_DFS.png" alt="Réseau social">
+            </a>
+
+        </aside>
+
+
+        <!-- SECTION ACCUEIL -->
+
+        <section class="accueil">
+
+            <div class="image-accueil">
+                <img src="images/Drone.jpg"
+                     alt="Drone survolant un champ agricole">
+            </div>
+
+            <div class="texte-accueil">
+
+                <h1>
+                    Comprendre son sol pour mieux cultiver
+                </h1>
+
+                <p>
+                    Cartographie par drone, fosse pédologique et analyses pour recommander les bonnes cultures.
+                </p>
+
+                <a href="pages/cartographie.html" class="bouton-explorer">
+                    Explorer
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- SECTION PRESENTATION DU PROJET -->
+
+        <section class="presentation">
+
+            <article class="carte-presentation">
+
+                <h2>LE PROJET</h2>
+
+                <p>
+                    Ce site présente le travail réalisé sur une parcelle : la cartographie effectuée avec un drone et un GPS, la réalisation d'une fosse pédologique, les analyses physico-chimiques du sol, et un outil de recommandation de cultures destiné aux agriculteurs.
+                </p>
+
+            </article>
+
+
+            <article class="carte-presentation">
+
+                <h2>SON INTÉRÊT</h2>
+
+                <p>
+                    Il s'adresse en priorité aux futurs élèves du cours de pédologie qui pourront découvrir concrètement les étapes d'une étude de sol, ainsi qu'aux agriculteurs
+                    souhaitant mieux comprendre les caractéristiques de leur parcelle et les apports nécessaires pour une culture donnée.
+                </p>
+
+            </article>
+
+        </section>
+
+
+        <!-- SECTION EXPLORER -->
+
+        <section class="explorer">
+
+            <h2>Explorer</h2>
+
+            <div class="cartes-explorer">
+
+
+                <!-- CARTE CARTOGRAPHIE -->
+
+                <article class="carte-explorer">
+
+                    <a href="pages/cartographie.html">
+
+                        <img src="images/cartographie_accueil.jpg"
+                             alt="Vue aérienne d'une parcelle agricole">
+
+                        <div class="texte-carte">
+                            <h3>Cartographie</h3>
+                            <p>En savoir plus</p>
+                        </div>
+
+                    </a>
+
+                </article>
+
+
+                <!-- CARTE FOSSE -->
+
+                <article class="carte-explorer">
+
+                    <a href="pages/fosse.html">
+
+                        <img src="images/WhatsApp Image 2026-12-16 at 23.05.35.jpeg"
+                             alt="Observation d'une fosse pédologique">
+
+                        <div class="texte-carte">
+                            <h3>Fosse</h3>
+                            <p>En savoir plus</p>
+                        </div>
+
+                    </a>
+
+                </article>
+
+
+                <!-- CARTE ANALYSES -->
+
+                <article class="carte-explorer">
+
+                    <a href="pages/analyses.html">
+
+                        <img src="images/Analyse_Cartographie.jpg"
+                             alt="Prélèvement d'un échantillon de sol">
+
+                        <div class="texte-carte">
+                            <h3>Analyses</h3>
+                            <p>En savoir plus</p>
+                        </div>
+
+                    </a>
+
+                </article>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ================= PIED DE PAGE ================= -->
+
+    <footer>
+
+        <p>
+            CartoDrone · Brief 3 · Décembre 2026 · Hiré Étienne NEMLIN
+        </p>
+
+    </footer>
+
 </body>
 </html>

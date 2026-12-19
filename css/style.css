@@ -1,38 +1,572 @@
+
 /* =========================================================
-   CartoDrone — feuille de style (À ÉCRIRE)
-   Une seule feuille pour toutes les pages.
-
-   Règle du brief : aucun framework ni bibliothèque CSS
-   (pas de Bootstrap, Tailwind, Bulma…).
-
-   Conseils :
-   - partez de VOTRE maquette : couleurs, polices, espacements ;
-   - déclarez votre charte graphique en variables dans :root
-     (--couleur-principale, --police-titres…) et réutilisez-les ;
-   - écrivez d'abord pour le téléphone (mobile first), puis ajoutez
-     vos points de rupture dans la section RESPONSIVE
-     avec @media (min-width: …) ;
-   - respectez « réduire les animations » (prefers-reduced-motion) ;
-   - les classes ajoutées par le JavaScript (.ouvert, .actif…)
-     sont listées ici, en commentaire, pour s'y retrouver.
+   CartoDrone — feuille de style
+   Brief 3 — Décembre 2026
    ========================================================= */
 
-/* ===== VARIABLES : charte graphique ===== */
+
+/* ===== VARIABLES : COULEURS ET POLICES ===== */
+
+:root {
+
+    /* Couleurs */
+    --couleur-principale: #c4a273;
+    --couleur-secondaire: #4b9c50;
+    --couleur-fond: #eff9df;
+    --couleur-bleu: #092343;
+    --couleur-vert-fonce: #003c28;
+    --couleur-blanc: #ffffff;
+    --couleur-noir: #111111;
+    --couleur-gris: #d9d9d9;
+    --couleur-rouge: #d85a5a;
+
+    /* Polices */
+    --police-principale: Arial, Helvetica, sans-serif;
+    --police-titres: Arial, Helvetica, sans-serif;
+}
 
 
-/* ===== BASE ===== */
+/*  BASE  */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--police-principale);
+    color: var(--couleur-noir);
+    background-color: var(--couleur-blanc);
+    line-height: 1.5;
+}
+
+h1, h2, h3 {
+    font-family: var(--police-titres);
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
 
 
-/* ===== EN-TÊTE ET MENU ===== */
+/* === EN-TÊTE ET MENU HORIZONTAL  */
+
+header {
+    width: 100%;
+    min-height: 64px;
+
+    background-color: var(--couleur-principale);
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 10px 20px;
+    gap: 20px;
+
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.12);
+}
+
+/* Logo CartoDrone */
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.logo span:first-child {
+    color: #176b36;
+}
+
+.logo span:last-child {
+    color: #f2c32e;
+}
+
+/* Menu de navigation horizontal */
+
+header nav {
+    display: flex;
+    align-items: center;
+}
+
+header nav ul {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 22px;
+}
+
+header nav ul li a {
+    font-size: 11px;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+header nav ul li a:hover,
+header nav ul li a[aria-current="page"] {
+    color: var(--couleur-blanc);
+}
 
 
 /* ===== CONTENU ===== */
 
+main {
+    width: 100%;
+    position: relative;
+    padding-left: 56px;
+}
+
+
+/* ===== BARRE VERTICALE DES RÉSEAUX SOCIAUX ===== */
+
+.reseaux-sociaux {
+    width: 56px;
+    height: 100%;
+
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    background-color: var(--couleur-gris);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    gap: 45px;
+    padding-top: 25px;
+}
+
+.reseaux-sociaux a {
+    width: 35px;
+    height: 35px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    transition: transform 0.3s ease;
+}
+
+.reseaux-sociaux a:hover {
+    transform: scale(1.12);
+}
+
+.reseaux-sociaux img {
+    width: 23px;
+    height: 23px;
+    object-fit: contain;
+}
+
+
+/* ===== SECTION ACCUEIL ===== */
+
+.accueil {
+    min-height: 215px;
+
+    background-color: var(--couleur-fond);
+
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+
+    gap: 30px;
+    padding: 12px 15px;
+}
+
+/* Image principale */
+
+.image-accueil {
+    width: 55%;
+    height: 190px;
+
+    overflow: hidden;
+    border-radius: 16px;
+}
+
+.image-accueil img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Texte de présentation */
+
+.texte-accueil {
+    width: 42%;
+}
+
+.texte-accueil h1 {
+    font-size: 23px;
+    line-height: 1.2;
+    margin-bottom: 12px;
+}
+
+.texte-accueil p {
+    font-size: 12px;
+    margin-bottom: 15px;
+}
+
+/* Bouton Explorer */
+
+.bouton-explorer {
+    display: inline-block;
+
+    background-color: var(--couleur-secondaire);
+    color: var(--couleur-blanc);
+
+    font-size: 17px;
+    font-weight: bold;
+
+    padding: 8px 12px;
+    border-radius: 10px;
+
+    transition: background-color 0.3s ease;
+}
+
+.bouton-explorer:hover {
+    background-color: #327a38;
+}
+
+
+/* ===== SECTION PRÉSENTATION ===== */
+
+.presentation {
+    min-height: 182px;
+
+    background-color: var(--couleur-bleu);
+
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+    gap: 20px;
+    padding: 30px 16px 18px;
+}
+
+.carte-presentation {
+    width: 47%;
+    min-height: 125px;
+
+    background-color: var(--couleur-secondaire);
+    color: var(--couleur-blanc);
+
+    border-radius: 14px;
+
+    padding: 23px 15px 12px;
+
+    position: relative;
+}
+
+.carte-presentation h2 {
+    font-size: 17px;
+    text-align: center;
+
+    position: absolute;
+    top: -13px;
+    left: 0;
+
+    width: 100%;
+}
+
+.carte-presentation p {
+    font-size: 11px;
+    line-height: 1.25;
+    font-weight: bold;
+}
+
+
+/* ===== SECTION EXPLORER ===== */
+
+.explorer {
+    min-height: 220px;
+
+    background-color: #f8f8f8;
+
+    padding: 7px 8px 35px;
+}
+
+.explorer > h2 {
+    text-align: center;
+    font-size: 23px;
+    font-weight: normal;
+
+    margin-bottom: 8px;
+}
+
+/* Conteneur des cartes */
+
+.cartes-explorer {
+    display: flex;
+    justify-content: space-around;
+    gap: 15px;
+}
+
+/* Cartes individuelles */
+
+.carte-explorer {
+    width: 33.33%;
+
+    background-color: var(--couleur-blanc);
+
+    border-radius: 13px;
+    overflow: hidden;
+
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.10);
+
+    transition: transform 0.3s ease;
+}
+
+.carte-explorer:hover {
+    transform: translateY(-4px);
+}
+
+.carte-explorer a {
+    display: block;
+}
+
+/* Images des cartes */
+
+.carte-explorer img {
+    width: 100%;
+    height: 100px;
+
+    object-fit: cover;
+}
+
+/* Textes des cartes */
+
+.texte-carte {
+    padding: 4px 6px 6px;
+}
+
+.texte-carte h3 {
+    font-size: 11px;
+    font-weight: normal;
+}
+
+.texte-carte p {
+    color: var(--couleur-rouge);
+    font-size: 11px;
+}
+
 
 /* ===== FORMULAIRES ===== */
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 10px;
+
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+
+    font-family: var(--police-principale);
+    font-size: 14px;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: 2px solid var(--couleur-secondaire);
+    border-color: var(--couleur-secondaire);
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    font-family: var(--police-principale);
+}
 
 
 /* ===== PIED DE PAGE ===== */
 
+footer {
+    min-height: 50px;
+
+    background-color: var(--couleur-vert-fonce);
+    color: var(--couleur-blanc);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+    padding: 12px;
+}
+
+footer p {
+    font-size: 15px;
+    font-weight: bold;
+}
+
 
 /* ===== RESPONSIVE ===== */
+
+/* Tablettes */
+
+@media (max-width: 900px) {
+
+    header {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    header nav ul {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .accueil {
+        gap: 15px;
+    }
+
+    .texte-accueil h1 {
+        font-size: 20px;
+    }
+
+    .presentation {
+        gap: 15px;
+    }
+
+}
+
+
+/* Téléphones */
+
+@media (max-width: 600px) {
+
+    header {
+        padding: 12px 8px;
+        gap: 12px;
+    }
+
+    .logo {
+        font-size: 20px;
+    }
+
+    header nav {
+        width: 100%;
+        overflow-x: auto;
+    }
+
+    header nav ul {
+        width: max-content;
+        justify-content: flex-start;
+        flex-wrap: nowrap;
+        gap: 15px;
+    }
+
+    header nav ul li a {
+        font-size: 10px;
+        white-space: nowrap;
+    }
+
+    main {
+        padding-left: 42px;
+    }
+
+    .reseaux-sociaux {
+        width: 42px;
+        gap: 30px;
+        padding-top: 20px;
+    }
+
+    .reseaux-sociaux a {
+        width: 28px;
+        height: 28px;
+    }
+
+    .reseaux-sociaux img {
+        width: 20px;
+        height: 20px;
+    }
+
+    .accueil {
+        flex-direction: column;
+        padding: 15px 10px;
+        gap: 15px;
+    }
+
+    .image-accueil {
+        width: 100%;
+        height: 180px;
+    }
+
+    .texte-accueil {
+        width: 100%;
+        text-align: center;
+    }
+
+    .texte-accueil h1 {
+        font-size: 22px;
+    }
+
+    .presentation {
+        flex-direction: column;
+        padding: 30px 12px 20px;
+        gap: 30px;
+    }
+
+    .carte-presentation {
+        width: 100%;
+        min-height: 125px;
+    }
+
+    .cartes-explorer {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .carte-explorer {
+        width: 100%;
+    }
+
+    .carte-explorer img {
+        height: 180px;
+    }
+
+    footer p {
+        font-size: 12px;
+    }
+
+}
+
+
+/* ===== ACCESSIBILITÉ : ANIMATIONS RÉDUITES ===== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+    }
+
+}

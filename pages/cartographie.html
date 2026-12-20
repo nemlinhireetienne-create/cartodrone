@@ -1,42 +1,247 @@
+
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <!-- TODO : adaptez cette description (150 caractères environ) à votre contenu -->
-  <meta name="description" content="Cartographier une parcelle agricole avec un drone et un GPS : planification de la mission, collecte et traitement des données.">
-  <title>Cartographie — CartoDrone</title>
-  <link rel="stylesheet" href="../css/style.css">
-  <script src="../js/script.js" defer></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <meta name="description" content="Découvrez les étapes de la cartographie agricole par drone et GPS, du plan de vol au traitement des images et à la production de cartes.">
+
+    <title>Cartographie — CartoDrone</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="../js/script.js" defer></script>
 </head>
+
 <body>
-  <header>
-    <a href="../index.html">CartoDrone</a>
-    <nav aria-label="Menu principal">
-      <ul>
-        <li><a href="../index.html">Accueil</a></li>
-        <li><a href="cartographie.html" aria-current="page">Cartographie</a></li>
-        <li><a href="fosse.html">Fosse pédologique</a></li>
-        <li><a href="analyses.html">Analyses du sol</a></li>
-        <li><a href="recommandation.html">Recommandation</a></li>
-        <li><a href="a-propos.html">À propos</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
-    </nav>
-  </header>
 
-  <main>
+    <header>
 
-    <!-- TODO :
-      Expliquez comment la parcelle a été cartographiée avec un drone et un GPS :
-      planification de la mission, collecte, traitement, carte obtenue et surface.
-      Ajoutez votre capsule vidéo et au moins un lien vers une ressource web fiable.
-      Le détail complet va dans docs/rapport-cartographie.md.
-    -->
-  </main>
+        <a href="../index.html" class="logo">
+            <span>Carto</span><span>Drone</span>
+        </a>
 
-  <footer>
-    <p>CartoDrone · Brief 3 · Décembre 2026 · <!-- TODO : votre prénom et votre nom --></p>
-  </footer>
+        <nav aria-label="Menu principal">
+            <ul>
+                <li><a href="../index.html">Accueil</a></li>
+                <li><a href="cartographie.html" aria-current="page">Cartographie</a></li>
+                <li><a href="fosse.html">Fosse</a></li>
+                <li><a href="analyses.html">Analyses</a></li>
+                <li><a href="recommandation.html">Recommandation</a></li>
+                <li><a href="a-propos.html">À-propos</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+
+    <!-- ================= CONTENU PRINCIPAL ================= -->
+
+    <main>
+
+         <!-- BARRE LATÉRALE DES RÉSEAUX SOCIAUX -->
+
+        <aside class="reseaux-sociaux" aria-label="Réseaux sociaux">
+
+            <a href="https://www.facebook.com/share/1E67A1jhi1/" target="_blank" aria-label="Facebook">
+              <svg xmlns="http://w3.org" width="24" height="24" viewBox="0 0 24 24" fill="#C19A6B">
+                   <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.469h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.469h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+              </svg>
+            </a>
+
+            <a href="https://linkedin.com" target="_blank" aria-label="LinkedIn">
+               <svg xmlns="https://www.linkedin.com/company/digital-farming-school/?contentTrackingId=vFOKSkSSS6aIzBtySN1psg%3D%3D&viewName=premium-nav-upsell-text&upsellOrderOrigin=Tracking%3Av1%3Apremium_nav_upsell_text%3ANav%3AIn-Product" width="24" height="24" viewBox="0 0 24 24" fill="#C19A6B">
+                  <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+               </svg>
+            </a>
+
+            <a href="https://www.dfs.ci/" target="_blank" aria-label="Autre réseau social">
+                <img src="../images/logo_DFS.png" alt="Réseau social">
+            </a>
+
+        </aside>
+
+
+        <!-- ================= INTRODUCTION ================= -->
+
+        <section class="introduction-cartographie">
+
+            <div class="texte-cartographie">
+
+                <h1>
+                    Cartographie par drone et GPS
+                </h1>
+
+                <p>
+                    La cartographie de la parcelle a été réalisée à l'aide d'un drone et d'un GPS afin d'obtenir une représentation précise et géoréférencée du terrain. Cette étape permet de connaître la surface exacte de la parcelle, d'observer sa structure et de disposer d'un support visuel pour l'analyse pédologique.
+                </p>
+
+            </div>
+
+
+        </section>
+
+
+        <!-- ================= ÉTAPES DE LA CARTOGRAPHIE ================= -->
+
+        <section class="etapes-cartographie">
+
+            <h2>Les étapes de la cartographie</h2>
+
+
+            <!-- ÉTAPE 1 -->
+
+            <article class="carte-etape etape-verte">
+
+                <div class="contenu-etape">
+
+                    <h3>1. Planification de la mission</h3>
+
+                    <p>
+                        Avant le vol, la zone à cartographier a été délimitée sur le terrain et la mission a été préparée minutieusement. Le plan de vol a permis de programmer dans un logiciel de planification automatique : le trajet que le drone suivra à une hauteur et à une vitesse précises, avec des prises de vue régulières. Les paramètres importants ont été fixés avant le décollage : altitude de vol, vitesse du drone, sens des passages et chevauchement des photos, afin d'obtenir des images nettes et exploitables pour la cartographie, avec une résolution adaptée (GSD).
+                    </p>
+
+                </div>
+
+                <div class="image-etape">
+
+                    <img src="../images/Carto1.jpeg"
+                         alt="Préparation de la mission de vol du drone">
+
+                </div>
+
+            </article>
+
+
+            <!-- ÉTAPE 2 -->
+
+            <article class="carte-etape etape-orange">
+
+                <div class="contenu-etape">
+
+                    <h3>2. Collecte des données</h3>
+
+                    <p>
+                        Le drone a été piloté manuellement au-dessus de la parcelle, en suivant la trajectoire définie lors de la planification. Le pilote a réalisé plusieurs passages réguliers afin de capturer des images qui se chevauchent et permettent de visualiser l'ensemble du terrain. Les points GPS ont également été relevés à l'aide d'un appareil de positionnement afin d'obtenir des coordonnées géographiques précises et de géoréférencer les données.
+                    </p>
+
+                </div>
+
+                <div class="image-etape">
+
+                    <img src="../images/Carto2.jpeg"
+                         alt="Collecte des données GPS sur une parcelle agricole">
+
+                </div>
+
+            </article>
+
+
+            <!-- ÉTAPE 3 -->
+
+            <article class="carte-etape etape-verte">
+
+                <div class="contenu-etape">
+
+                    <h3>3. Traitement des images</h3>
+
+                    <p>
+                        Les photographies prises lors du vol manuel ont ensuite été intégrées dans un logiciel de photogrammétrie. Les logiciels de traitement d'images permettent de traiter les images, d'aligner les différentes prises de position et de reconstituer le paysage numérique. Après l'assemblage des images, le logiciel génère une orthomosaïque, c'est-à-dire une carte géoréférencée de la parcelle, ainsi qu'un modèle numérique de surface qui représente le relief du terrain.
+                    </p>
+
+                </div>
+
+                <div class="image-etape">
+
+                    <img src="../images/Carto3.jpeg"
+                         alt="Traitement des images aériennes d'une parcelle">
+
+                </div>
+
+            </article>
+
+
+            <!-- ÉTAPE 4 -->
+
+            <article class="carte-etape etape-bleue">
+
+                <div class="contenu-etape">
+
+                    <h3>4. Carte obtenue et surface</h3>
+
+                    <p>
+                        Le résultat principal de la mission est une orthophoto haute résolution de la parcelle, obtenue à partir des photographies prises lors du vol manuel. Grâce à cette carte géoréférencée, la parcelle peut être visualisée avec précision et ses limites peuvent être identifiées. Cette information est essentielle pour la suite du projet : elle permet d'interpréter correctement les analyses de sol, de localiser la fosse pédologique et d'alimenter l'outil de recommandation de cultures.
+                    </p>
+
+                    <p class="surface-parcelle">
+                        <strong>Surface de la parcelle :</strong>
+                        250 m²
+                    </p>
+
+                </div>
+
+                <div class="image-etape">
+
+                    <img src="../images/carte-parcelle.jpg"
+                         alt="Carte aérienne obtenue après cartographie">
+
+                </div>
+
+            </article>
+
+
+            <!-- ================= CAPSULE VIDÉO ================= -->
+
+            <section class="capsule-video">
+
+                <h2>Capsule vidéo</h2>
+
+                <video controls preload="metadata"
+                       poster="../images/video-cartographie.jpg">
+
+                    <source src="../videos/Drone Clip 2 _ Survol (1).mp4"
+                            type="video/mp4"> Votre navigateur ne prend pas en charge la lecture de cette vidéo.
+
+                </video>
+
+            </section>
+
+
+            <!-- ================= RESSOURCE COMPLÉMENTAIRE ================= -->
+
+            <section class="ressource-cartographie">
+
+                <h2>Ressource complémentaire</h2>
+
+                <p>
+                    Pour approfondir les principes de la cartographie par drone et de la photogrammétrie, vous pouvez consulter cette ressource utile :
+                </p>
+
+                <a href="https://www.fao.org/"
+                   target="_blank"
+                   rel=" "> FAO — Drones pour l'agriculture (guide pratique)
+
+                </a>
+
+            </section>
+
+        </section>
+
+    </main>
+
+
+    <!-- ================= PIED DE PAGE ================= -->
+
+    <footer>
+
+        <p>
+            CartoDrone · Brief 3 · Décembre 2026 ·Hiré Étienne NEMLIN
+        </p>
+
+    </footer>
+
 </body>
+
 </html>

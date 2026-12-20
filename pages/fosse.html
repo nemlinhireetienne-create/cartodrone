@@ -1,43 +1,310 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <!-- TODO : adaptez cette description (150 caractères environ) à votre contenu -->
-  <meta name="description" content="Réaliser une fosse pédologique et lire les horizons du sol : méthode, observations et photos de terrain.">
+
+  <meta name="description"
+    content="Découvrez le profil pédologique de la parcelle CartoDrone, les horizons du sol, leurs caractéristiques et les observations réalisées sur le terrain.">
+
   <title>Fosse pédologique — CartoDrone</title>
+
   <link rel="stylesheet" href="../css/style.css">
   <script src="../js/script.js" defer></script>
 </head>
+
 <body>
+
+  <!-- ================= EN-TÊTE ================= -->
+
   <header>
-    <a href="../index.html">CartoDrone</a>
+
+    <a href="../index.html" class="logo">
+      <span>Carto</span><span>Drone</span>
+    </a>
+
     <nav aria-label="Menu principal">
       <ul>
         <li><a href="../index.html">Accueil</a></li>
         <li><a href="cartographie.html">Cartographie</a></li>
-        <li><a href="fosse.html" aria-current="page">Fosse pédologique</a></li>
-        <li><a href="analyses.html">Analyses du sol</a></li>
+        <li><a href="fosse.html" aria-current="page">Fosse</a></li>
+        <li><a href="analyses.html">Analyses</a></li>
         <li><a href="recommandation.html">Recommandation</a></li>
-        <li><a href="a-propos.html">À propos</a></li>
+        <li><a href="a-propos.html">À-propos</a></li>
         <li><a href="contact.html">Contact</a></li>
       </ul>
     </nav>
+
   </header>
 
-  <main>
-    <h1>La fosse pédologique</h1>
 
-    <!-- TODO :
-      Expliquez comment réaliser une fosse pédologique et décrivez les horizons
-      observés (profondeur, couleur, texture, structure, racines), avec vos photos,
-      votre capsule vidéo et au moins un lien vers une ressource web fiable.
-      Le détail complet va dans docs/rapport-fosse.md.
-    -->
+  <!-- ================= CONTENU PRINCIPAL ================= -->
+
+  <main>
+
+    <!-- BARRE VERTICALE DES RÉSEAUX SOCIAUX -->
+
+    <aside class="reseaux-sociaux" aria-label="Réseaux sociaux">
+
+      <a href="https://www.facebook.com/share/1E67A1jhi1/" target="_blank" aria-label="Facebook">
+        <svg xmlns="http://w3.org" width="24" height="24" viewBox="0 0 24 24" fill="#C19A6B">
+          <path
+            d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.469h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.469h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+        </svg>
+      </a>
+
+      <a href="https://linkedin.com" target="_blank" aria-label="LinkedIn">
+        <svg
+          xmlns="https://www.linkedin.com/company/digital-farming-school/?contentTrackingId=vFOKSkSSS6aIzBtySN1psg%3D%3D&viewName=premium-nav-upsell-text&upsellOrderOrigin=Tracking%3Av1%3Apremium_nav_upsell_text%3ANav%3AIn-Product"
+          width="24" height="24" viewBox="0 0 24 24" fill="#C19A6B">
+          <path
+            d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+        </svg>
+      </a>
+
+      <a href="https://www.dfs.ci/" aria-label="Autre réseau social">
+        <img src="../images/logo_DFS.png" alt="Réseau social">
+      </a>
+
+    </aside>
+
+
+    <!-- ================= BANNIÈRE PRINCIPALE ================= -->
+
+    <section class="banniere-fosse">
+
+      <div class="texte-banniere">
+
+        <h1>LA FOSSE PÉDOLOGIQUE</h1>
+
+        <p>
+          Observation des horizons du sol, description morphologique (couleur, texture, structure) et prélèvement.
+        </p>
+
+      </div>
+
+    </section>
+
+
+    <!-- ================= SECTION PROFIL DU SOL ================= -->
+
+    <section class="contenu-fosse">
+
+
+      <!-- PROFIL ET HORIZONS OBSERVÉS -->
+
+      <article class="profil-sol">
+
+        <h2>Profil et horizons observés</h2>
+
+
+        <!-- HORIZON O -->
+
+        <div class="horizon">
+
+          <div class="nom-horizon horizon-o">
+            <h3>Horizon O (0 - 5 cm)</h3>
+          </div>
+
+          <div class="description-horizon">
+
+            <p>
+              <strong>Litière / surface :</strong> débris végétaux, matière organique fraîche.
+            </p>
+
+          </div>
+
+        </div>
+
+
+        <!-- HORIZON A -->
+
+        <div class="horizon">
+
+          <div class="nom-horizon horizon-a">
+            <h3>Horizon A (5 - 30 cm)</h3>
+          </div>
+
+          <div class="description-horizon">
+
+            <h3>Horizon A - Couche arable</h3>
+
+            <ul>
+              <li>
+                Texture : limono-sableuse /
+                argilo-limoneuse.
+              </li>
+
+              <li>
+                Structure : limoneuse, présence
+                de racines et vers.
+              </li>
+
+              <li>
+                Prélèvement échantillons envoyé
+                au laboratoire.
+              </li>
+            </ul>
+
+          </div>
+
+        </div>
+
+
+        <!-- HORIZON B -->
+
+        <div class="horizon">
+
+          <div class="nom-horizon horizon-b">
+            <h3>Horizon B (30 - 70 cm)</h3>
+          </div>
+
+          <div class="description-horizon">
+
+            <h3>Horizon B - Horizon d'accumulation</h3>
+
+            <ul>
+              <li>
+                Couleur (Munsell) : à préciser.
+              </li>
+
+              <li>
+                Compacité / porosité : à observer.
+              </li>
+
+              <li>
+                Réserve en eau et enracinement profond.
+              </li>
+            </ul>
+
+          </div>
+
+        </div>
+
+
+        <!-- HORIZON C -->
+
+        <div class="horizon">
+
+          <div class="nom-horizon horizon-c">
+            <h3>Horizon C (+ de 70 cm)</h3>
+          </div>
+
+          <div class="description-horizon">
+
+            <h3>Éléments grossiers / Cailloux : 70 %</h3>
+
+            <p>
+              Limite d'enracinement et drainage
+              en profondeur.
+            </p>
+
+          </div>
+
+        </div>
+
+      </article>
+
+
+      <!-- ================= PHOTOS ET VIDÉO ================= -->
+
+      <div class="medias-fosse">
+
+
+        <!-- PHOTO DE LA FOSSE -->
+
+        <article class="carte-media">
+
+          <h3>Photo terrain annoté</h3>
+
+          <div class="cadre-media">
+
+            <img src="../images/fosse-annotee.jpg" alt="Photo annotée du profil de la fosse pédologique">
+
+          </div>
+
+          <p>
+            Fosse orientée face au soleil avec mètre ruban gradué.
+          </p>
+
+        </article>
+
+
+        <!-- VIDÉO DE LA FOSSE -->
+
+        <article class="carte-media">
+
+          <h3>Capsule vidéo : Réaliser une fosse</h3>
+
+          <div class="cadre-media">
+
+            <video controls preload="metadata" poster="../images/video-fosse.jpg">
+
+              <source src="../videos/realisation-fosse.mp4" type="video/mp4"> Votre navigateur ne prend pas en charge la
+              lecture de cette vidéo.
+            </video>
+
+          </div>
+
+          <p>
+            Étape de creusement, nettoyage du profil et test de texture à la main.
+          </p>
+
+        </article>
+
+      </div>
+
+
+      <!-- ================= RESSOURCES ================= -->
+
+      <section class="ressources-fosse">
+
+        <div class="texte-ressource">
+
+          <h2>Ressources Web pédagogiques - Pédologie</h2>
+
+          <p>
+            Référentiel pédagogique / FAO - Guide de protection des sols et des profils.
+          </p>
+
+        </div>
+
+        <a href="https://www.fao.org/soils-portal/fr/" target="_blank" rel="noopener noreferrer"
+          class="bouton-ressource"> Consulter la ressource →
+        </a>
+
+      </section>
+
+
+      <!-- ================= NAVIGATION ENTRE LES PAGES ================= -->
+
+      <div class="navigation-pages">
+
+        <a href="cartographie.html" class="bouton-precedent"> ← Cartographie
+        </a>
+
+        <a href="analyses.html" class="bouton-suivant"> Analyse du sol →
+        </a>
+
+      </div>
+
+    </section>
+
   </main>
 
+
+  <!-- ================= PIED DE PAGE ================= -->
+
   <footer>
-    <p>CartoDrone · Brief 3 · Décembre 2026 · <!-- TODO : votre prénom et votre nom --></p>
+
+    <p>
+      CartoDrone · Brief 3 · Décembre 2026 ·
+      Hiré Étienne NEMLIN
+    </p>
+
   </footer>
+
 </body>
+
 </html>

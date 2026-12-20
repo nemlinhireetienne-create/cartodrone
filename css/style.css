@@ -19,6 +19,7 @@
     --couleur-noir: #111111;
     --couleur-gris: #d9d9d9;
     --couleur-rouge: #d85a5a;
+    --couleur-vert-clair: #b4e38e;  
 
     /* Polices */
     --police-principale: Arial, Helvetica, sans-serif;
@@ -197,7 +198,7 @@ main {
 
 .image-accueil {
     width: 55%;
-    height: 190px;
+    height: 500px;
 
     overflow: hidden;
     border-radius: 16px;
@@ -216,13 +217,13 @@ main {
 }
 
 .texte-accueil h1 {
-    font-size: 23px;
+    font-size: 65px;
     line-height: 1.2;
     margin-bottom: 12px;
 }
 
 .texte-accueil p {
-    font-size: 12px;
+    font-size: 30px;
     margin-bottom: 15px;
 }
 
@@ -278,7 +279,7 @@ main {
 }
 
 .carte-presentation h2 {
-    font-size: 17px;
+    font-size: 20px;
     text-align: center;
 
     position: absolute;
@@ -289,7 +290,7 @@ main {
 }
 
 .carte-presentation p {
-    font-size: 11px;
+    font-size: 16px;
     line-height: 1.25;
     font-weight: bold;
 }
@@ -337,7 +338,7 @@ main {
 }
 
 .carte-explorer:hover {
-    transform: translateY(-4px);
+    transform: translateY(-8px);
 }
 
 .carte-explorer a {
@@ -348,7 +349,7 @@ main {
 
 .carte-explorer img {
     width: 100%;
-    height: 100px;
+    height: 350px;
 
     object-fit: cover;
 }
@@ -360,13 +361,13 @@ main {
 }
 
 .texte-carte h3 {
-    font-size: 11px;
+    font-size: 18px;
     font-weight: normal;
 }
 
 .texte-carte p {
     color: var(--couleur-rouge);
-    font-size: 11px;
+    font-size: 14px;
 }
 
 
@@ -397,6 +398,1215 @@ button {
     border: none;
     font-family: var(--police-principale);
 }
+
+
+
+/* <================================================================= Le corps Analyse  ===========================================================================> */
+
+
+.introduction-analyses {
+    min-height: 225px;
+
+    background-color: var(--couleur-bleu);
+    color: var(--couleur-blanc);
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 25px;
+    padding: 20px 25px;
+}
+
+/* Texte introduction */
+
+.texte-introduction {
+    width: 57%;
+}
+
+.texte-introduction h1 {
+    font-size: 50px;
+    line-height: 1.15;
+    margin-bottom: 12px;
+}
+
+.texte-introduction p {
+    font-size: 22px;
+    line-height: 1.5;
+    margin-bottom: 13px;
+}
+
+/* Boutons introduction */
+
+.boutons-introduction {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.bouton-principal,
+.bouton-secondaire {
+    display: inline-block;
+
+    padding: 8px 12px;
+    border-radius: 6px;
+
+    font-size: 15px;
+    font-weight: bold;
+
+    transition: background-color 0.3s ease;
+}
+
+.bouton-principal {
+    background-color: #1686e8;
+    color: var(--couleur-blanc);
+}
+
+.bouton-principal:hover {
+    background-color: #0866bd;
+}
+
+.bouton-secondaire {
+    background-color: var(--couleur-secondaire);
+    color: var(--couleur-blanc);
+}
+
+.bouton-secondaire:hover {
+    background-color: #347c3a;
+}
+
+/* Informations rapides */
+
+.informations-rapides {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+
+    margin-top: 17px;
+}
+
+.informations-rapides div {
+    display: flex;
+    flex-direction: column;
+}
+
+.informations-rapides strong {
+    font-size: 18px;
+}
+
+.informations-rapides span {
+    font-size: 18px;
+}
+
+
+/* ===== PARAMÈTRES ANALYSÉS ===== */
+
+.parametres {
+    width: 39%;
+
+    background-color: #21a956;
+    color: var(--couleur-blanc);
+
+    padding: 12px;
+    border-radius: 10px;
+}
+
+.parametres h2 {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.grille-parametres {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+}
+
+.parametre {
+    background-color: var(--couleur-blanc);
+    color: var(--couleur-noir);
+
+    padding: 8px;
+    border-radius: 6px;
+}
+
+.parametre h3 {
+    color: var(--couleur-secondaire);
+    font-size: 16px;
+}
+
+.parametre p {
+    font-size: 16px;
+    line-height: 1.3;
+}
+
+.parametre:last-child {
+    grid-column: 1 / 3;
+}
+
+
+/* ===== SECTION MÉTHODES ===== */
+
+.methodes {
+    background-color: var(--couleur-blanc);
+    padding: 25px 20px 30px;
+}
+
+.methodes > h2,
+.resultats > h2,
+.ressources > h2,
+.interpretation > h2 {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.description-section {
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.introduction-section {
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+/* Grille des méthodes */
+
+.grille-methodes {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+.carte-methode {
+    min-height: 125px;
+
+    padding: 12px 10px;
+
+    border-radius: 6px;
+    border-top: 4px solid var(--couleur-secondaire);
+
+    box-shadow: 0 2px 7px rgba(0, 0, 0, 0.10);
+}
+
+.methode-verte {
+    border-top-color: #279b53;
+}
+
+.methode-orange {
+    border-top-color: #d99a36;
+}
+
+.methode-bleue {
+    border-top-color: #2788db;
+}
+
+.methode-verte-claire {
+    border-top-color: #51ad72;
+}
+
+.numero-etape {
+    display: block;
+
+    color: var(--couleur-secondaire);
+    font-size: 14px;
+    font-weight: bold;
+
+    margin-bottom: 5px;
+}
+
+.carte-methode h3 {
+    font-size: 14px;
+    margin-bottom: 6px;
+}
+
+.carte-methode p {
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+.references-methodes {
+    font-size: 11px;
+    margin-top: 18px;
+}
+
+
+/* ===== SECTION RÉSULTATS ===== */
+
+.resultats {
+    background-color: var(--couleur-bleu);
+    color: var(--couleur-blanc);
+
+    padding: 25px 20px 30px;
+}
+
+.resultats > h2 {
+    margin-bottom: 7px;
+}
+
+.resultats > .description-section {
+    margin-bottom: 20px;
+}
+
+/* Grille des résultats */
+
+.grille-resultats {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+}
+
+/* Cartes résultats */
+
+.carte-resultat {
+    background-color: var(--couleur-blanc);
+    color: var(--couleur-noir);
+
+    padding: 12px;
+    border-radius: 7px;
+}
+
+.carte-resultat h3 {
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+
+/* ===== TABLEAUX DES RÉSULTATS ===== */
+
+.tableau-conteneur {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.carte-resultat table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 9px;
+}
+
+.carte-resultat th,
+.carte-resultat td {
+    padding: 7px 4px;
+    text-align: left;
+    border-bottom: 1px solid #e2e2e2;
+}
+
+.carte-resultat th {
+    background-color: #f0f3f0;
+    font-weight: bold;
+}
+
+.etat-bon,
+.etat-moyen,
+.etat-faible {
+    display: inline-block;
+
+    padding: 3px 5px;
+    border-radius: 10px;
+
+    font-size: 8px;
+    font-weight: bold;
+}
+
+.etat-bon {
+    background-color: #e0f4e5;
+    color: #18813b;
+}
+
+.etat-moyen {
+    background-color: #fff1d5;
+    color: #a56b0c;
+}
+
+.etat-faible {
+    background-color: #fbe0e0;
+    color: #c23838;
+}
+
+
+/* ===== INTERPRÉTATION DES RÉSULTATS ===== */
+
+.interpretation-resultat {
+    display: flex;
+    align-items: flex-start;
+    gap: 9px;
+
+    background-color: #e9f6f5;
+
+    padding: 10px;
+    margin-top: 15px;
+
+    border-radius: 6px;
+}
+
+.icone-interpretation {
+    min-width: 20px;
+    height: 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: var(--couleur-blanc);
+    color: var(--couleur-secondaire);
+
+    border-radius: 50%;
+    font-weight: bold;
+    font-size: 12px;
+}
+
+.interpretation-resultat h4 {
+    font-size: 10px;
+    margin-bottom: 4px;
+}
+
+.interpretation-resultat p {
+    font-size: 9px;
+    line-height: 1.4;
+}
+
+
+/* ===== SECTION INTERPRÉTATION ===== */
+
+.interpretation {
+    background-color: var(--couleur-blanc);
+    padding: 25px 20px;
+}
+
+.grille-interpretation {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+
+    margin-top: 15px;
+}
+
+.carte-interpretation {
+    background-color: #f1f6f1;
+
+    padding: 12px;
+    border-radius: 7px;
+
+    border-top: 4px solid var(--couleur-secondaire);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.carte-interpretation h3 {
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.carte-interpretation p {
+    font-size: 11px;
+    line-height: 1.4;
+    margin-bottom: 6px;
+}
+
+
+/* ===== SECTION RESSOURCES ===== */
+
+.ressources {
+    background-color: var(--couleur-blanc);
+    padding: 15px 20px 25px;
+}
+
+.grille-ressources {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+
+    margin-top: 15px;
+}
+
+.carte-ressource {
+    min-height: 135px;
+
+    background-color: #f3f8f2;
+
+    padding: 12px;
+
+    border-radius: 8px;
+    border-bottom: 3px solid #d5dfd5;
+
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.08);
+}
+
+.carte-ressource h3 {
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.carte-ressource p {
+    font-size: 11px;
+    line-height: 1.5;
+    margin-bottom: 10px;
+}
+
+.carte-ressource a {
+    display: inline-block;
+
+    font-size: 9px;
+    font-weight: bold;
+
+    color: var(--couleur-vert-fonce);
+}
+
+.carte-ressource a:hover {
+    color: var(--couleur-secondaire);
+    text-decoration: underline;
+}
+
+
+/* ===== SECTION TÉLÉCHARGEMENT ===== */
+
+.telechargement {
+    width: 75%;
+    max-width: 650px;
+
+    margin: 15px auto 25px;
+    padding: 20px;
+
+    background-color: #17834c;
+    color: var(--couleur-blanc);
+
+    border-radius: 10px;
+}
+
+.telechargement h2 {
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.telechargement p {
+    font-size: 12px;
+    line-height: 1.5;
+    margin-bottom: 15px;
+}
+
+.boutons-rapport {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.bouton-contact,
+.bouton-rapport {
+    display: inline-block;
+
+    padding: 7px 12px;
+    border-radius: 5px;
+
+    font-size: 11px;
+    font-weight: bold;
+
+    transition: background-color 0.3s ease;
+}
+
+.bouton-contact {
+    background-color: var(--couleur-blanc);
+    color: var(--couleur-vert-fonce);
+}
+
+.bouton-contact:hover {
+    background-color: #e3e3e3;
+}
+
+.bouton-rapport {
+    background-color: #1686e8;
+    color: var(--couleur-blanc);
+}
+
+.bouton-rapport:hover {
+    background-color: #0866bd;
+}
+/* <================================================================= Fin du corps de Analyse  ===========================================================================> */
+
+
+
+/* <================================================================= Le corps de Cartographie  ===========================================================================> */
+
+/* ===== INTRODUCTION CARTOGRAPHIE ===== */
+
+.introduction-cartographie {
+
+    min-height: 130px;
+
+    color: var(--couleur-blanc);
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 20px;
+    padding: 15px 25px;
+
+    background-image: url("../images/Cartographie.webp");
+
+    background-size: cover;
+    background-position: center;
+
+}
+
+/* Texte d'introduction */
+
+.texte-cartographie {
+
+    width: 65%;
+
+}
+
+.texte-cartographie h1 {
+
+    font-size: 30px;
+    line-height: 1.2;
+
+    margin-bottom: 200px;
+
+}
+
+.texte-cartographie p {
+
+    font-size: 18px;
+    line-height: 1.5;
+
+    text-align: justify;
+
+}
+
+
+/* ===== SECTION ÉTAPES DE LA CARTOGRAPHIE ===== */
+
+.etapes-cartographie {
+
+    background-color: var(--couleur-bleu);
+    color: var(--couleur-blanc);
+
+    padding: 20px 12px 25px;
+
+}
+
+/* Titre principal */
+
+.etapes-cartographie > h2 {
+
+    text-align: center;
+
+    font-size: 20px;
+    font-style: italic;
+
+    margin-bottom: 20px;
+
+}
+
+
+/* ===== CARTES DES ÉTAPES ===== */
+
+.carte-etape {
+
+    width: 100%;
+    min-height: 125px;
+
+    background-color: #f4f6f7;
+    color: var(--couleur-noir);
+
+    border-radius: 10px;
+
+    padding: 10px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 12px;
+
+    margin-bottom: 12px;
+
+    overflow: hidden;
+
+}
+
+/* Couleurs des bordures */
+
+.etape-verte {
+
+    border-top: 4px solid #61bd69;
+
+}
+
+.etape-orange {
+
+    border-top: 4px solid #e7a34a;
+
+}
+
+.etape-bleue {
+
+    border-top: 4px solid #2589e5;
+
+}
+
+
+/* ===== CONTENU DES ÉTAPES ===== */
+
+.contenu-etape {
+
+    width: 65%;
+
+}
+
+.contenu-etape h3 {
+
+    font-size: 18px;
+    font-style: italic;
+    font-weight: bold;
+
+    margin-bottom: 5px;
+
+}
+
+.contenu-etape p {
+
+    font-size: 16px;
+    line-height: 1.4;
+
+    text-align: justify;
+
+}
+
+/* Surface de la parcelle */
+
+.contenu-etape .surface-parcelle {
+
+    margin-top: 8px;
+
+    font-size: 12px;
+    text-align: left;
+
+}
+
+
+/* ===== IMAGES DES ÉTAPES ===== */
+
+.image-etape {
+
+    width: 35%;
+    height: 200px;
+
+    overflow: hidden;
+
+    border-radius: 6px;
+
+    flex-shrink: 0;
+
+}
+
+.image-etape img {
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+}
+
+
+/* ===== CAPSULE VIDÉO ===== */
+
+.capsule-video {
+
+    margin-top: 18px;
+
+}
+
+.capsule-video h2 {
+
+    font-size: 18px;
+
+    margin-bottom: 8px;
+
+}
+
+.capsule-video video {
+
+    display: block;
+
+    width: 100%;
+    height: 190px;
+
+    background-color: #d9d9d9;
+
+    border-radius: 8px;
+
+    object-fit: contain;
+
+}
+
+
+/* ===== RESSOURCE COMPLÉMENTAIRE ===== */
+
+.ressource-cartographie {
+
+    margin-top: 15px;
+
+}
+
+.ressource-cartographie h2 {
+
+    font-size: 15px;
+
+    margin-bottom: 8px;
+
+}
+
+.ressource-cartographie p {
+
+    font-size: 14px;
+    line-height: 1.5;
+
+    margin-bottom: 6px;
+
+}
+
+.ressource-cartographie a {
+
+    display: inline-block;
+
+    font-size: 12px;
+    font-weight: bold;
+
+    color: var(--couleur-blanc);
+
+    text-decoration: underline;
+
+    transition: color 0.3s ease;
+
+}
+
+.ressource-cartographie a:hover {
+
+    color: #a9e8b0;
+
+}
+
+/* <================================================================= Fin du corps de Cartographie  ===========================================================================> */
+
+
+/* <================================================================= Le corps de la fosse  ===========================================================================> */
+
+
+/* ===== BANNIÈRE PRINCIPALE ===== */
+
+.banniere-fosse {
+
+    width: 100%;
+    height: 700px;
+
+    background-image:url("../images/Fosse_garde.jpeg");
+
+    background-size: cover;
+    background-position: center;
+
+    padding: 10px 30px;
+
+    color: var(--couleur-blanc);
+
+}
+
+.texte-banniere {
+
+    width: 100%;
+
+}
+
+.texte-banniere h1 {
+
+    font-size: 60px;
+    font-weight: bold;
+
+    margin-bottom: 20px;
+
+}
+
+.texte-banniere p {
+
+    max-width: 420px;
+
+    font-size: 30px;
+    line-height: 1.5;
+
+    font-weight: bold;
+
+}
+
+
+/* ===== CONTENU PRINCIPAL DE LA FOSSE ===== */
+
+.contenu-fosse {
+
+    background-color: var(--couleur-bleu);
+    color: var(--couleur-blanc);
+
+    padding: 15px 10px 20px;
+
+}
+
+
+/* ===== ORGANISATION DU PROFIL ET DES MÉDIAS ===== */
+
+.contenu-fosse {
+
+    display: grid;
+
+    grid-template-columns: 1.15fr 0.95fr;
+
+    gap: 15px;
+
+}
+
+
+/* ===== PROFIL ET HORIZONS OBSERVÉS ===== */
+
+.profil-sol {
+
+    background-color: var(--couleur-vert-clair);
+    color: var(--couleur-noir);
+
+    border-radius: 12px;
+
+    padding: 15px 10px;
+
+}
+
+.profil-sol h2 {
+
+  color: var(--couleur-blanc);
+    
+  text-align: center;
+
+    font-size: 25px;
+    font-weight: bold;
+
+    margin-bottom: 20px;
+
+}
+
+
+/* ===== ORGANISATION DES HORIZONS ===== */
+
+.horizon {
+
+    display: grid;
+
+    grid-template-columns: 30% 1fr;
+
+    align-items: stretch;
+
+    gap: 10px;
+
+    margin-bottom: 15px;
+
+}
+
+.nom-horizon {
+
+    min-height: 48px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 6px;
+
+    color: var(--couleur-blanc);
+
+    text-align: center;
+
+}
+
+.nom-horizon h3 {
+
+    font-size: 14px;
+    line-height: 1.4;
+
+}
+
+
+/* Couleur de chaque horizon */
+
+.horizon-o {
+
+    background-color: #503b20;
+
+}
+
+.horizon-a {
+
+    background-color: #76502d;
+
+}
+
+.horizon-b {
+
+    background-color: #9a6738;
+
+}
+
+.horizon-c {
+
+    background-color: #c7a77b;
+
+}
+
+
+/* ===== DESCRIPTION DES HORIZONS ===== */
+
+.description-horizon {
+
+    min-height: 48px;
+
+    background-color: var(--couleur-blanc);
+
+    padding: 7px 9px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+}
+
+.description-horizon h3 {
+
+    font-size: 14px;
+
+    margin-bottom: 2px;
+
+}
+
+.description-horizon p,
+.description-horizon li {
+
+    font-size: 11px;
+    line-height: 1.35;
+
+}
+
+.description-horizon ul {
+
+    padding-left: 12px;
+    list-style: disc;
+
+}
+
+
+/* ===== PARTIE PHOTOS ET VIDÉOS ===== */
+
+.medias-fosse {
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 15px;
+
+}
+
+
+/* ===== CARTES MÉDIAS ===== */
+
+.carte-media {
+
+    background-color: #e5e5e5;
+    color: var(--couleur-noir);
+
+    border-radius: 12px;
+
+    padding: 8px 10px;
+
+    flex: 1;
+
+    display: flex;
+    flex-direction: column;
+
+}
+
+.carte-media h3 {
+
+    font-size: 14px;
+    font-weight: bold;
+
+    margin-bottom: 5px;
+
+}
+
+
+/* ===== CADRES PHOTOS ET VIDÉOS ===== */
+
+.cadre-media {
+
+    width: 100%;
+    height: 130px;
+
+    background-color: var(--couleur-blanc);
+
+    border-radius: 9px;
+
+    overflow: hidden;
+
+}
+
+.cadre-media img {
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center;
+
+}
+
+.cadre-media video {
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: contain;
+
+    background-color: var(--couleur-blanc);
+
+}
+
+.carte-media > p {
+
+    font-size: 12px;
+    font-weight: bold;
+
+    margin-top: 5px;
+
+}
+
+
+/* ===== RESSOURCES PÉDAGOGIQUES ===== */
+
+.ressources-fosse {
+
+    grid-column: 1 / -1;
+
+    background-color: var(--couleur-vert-clair);
+    color: var(--couleur-noir);
+
+    padding: 12px 18px;
+
+    border-radius: 8px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 15px;
+
+    margin-top: 8px;
+
+}
+
+.texte-ressource h2 {
+
+    font-size: 14px;
+
+    margin-bottom: 8px;
+
+}
+
+.texte-ressource p {
+
+    font-size: 12px;
+
+}
+
+
+/* ===== BOUTON RESSOURCE ===== */
+
+.bouton-ressource {
+
+    background-color: #0878ed;
+    color: var(--couleur-blanc);
+
+    padding: 8px 10px;
+
+    border-radius: 6px;
+
+    font-size: 12px;
+    font-weight: bold;
+
+    white-space: nowrap;
+
+    transition: background-color 0.3s ease;
+
+}
+
+.bouton-ressource:hover {
+
+    background-color: #075bb3;
+
+}
+
+
+/* ===== NAVIGATION ENTRE LES PAGES ===== */
+
+.navigation-pages {
+
+    grid-column: 1 / -1;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    margin-top: 0;
+
+}
+
+.bouton-precedent,
+.bouton-suivant {
+
+    display: inline-block;
+
+    padding: 9px 12px;
+
+    border-radius: 8px;
+
+    color: var(--couleur-noir);
+
+    font-size: 12px;
+    font-weight: bold;
+
+    transition: transform 0.3s ease,
+                background-color 0.3s ease;
+
+}
+
+.bouton-precedent {
+
+    background-color: #4eaf61;
+
+}
+
+.bouton-suivant {
+
+    background-color: #4eaf61;
+
+}
+
+.bouton-precedent:hover,
+.bouton-suivant:hover {
+
+    background-color: #7bd18a;
+
+    transform: translateY(-2px);
+
+}
+
+
+/* <================================================================= Fin du corps de la fosse  ===========================================================================> */
 
 
 /* ===== PIED DE PAGE ===== */

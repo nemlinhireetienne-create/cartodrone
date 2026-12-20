@@ -1,44 +1,578 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <!-- TODO : adaptez cette description (150 caractères environ) à votre contenu -->
-  <meta name="description" content="Résultats et interprétation des analyses physico-chimiques du sol de la parcelle : pH, azote, phosphore, potassium, matière organique.">
+
+  <meta name="description"
+    content="Découvrez les analyses physico-chimiques du sol, les résultats des parcelles et les interprétations proposées par CartoDrone.">
+
   <title>Analyses du sol — CartoDrone</title>
+
   <link rel="stylesheet" href="../css/style.css">
   <script src="../js/script.js" defer></script>
 </head>
+
 <body>
+
+  <!-- ================= EN-TÊTE ================= -->
+
   <header>
-    <a href="../index.html">CartoDrone</a>
+
+    <a href="../index.html" class="logo">
+      <span>Carto</span><span>Drone</span>
+    </a>
+
     <nav aria-label="Menu principal">
       <ul>
         <li><a href="../index.html">Accueil</a></li>
         <li><a href="cartographie.html">Cartographie</a></li>
-        <li><a href="fosse.html">Fosse pédologique</a></li>
-        <li><a href="analyses.html" aria-current="page">Analyses du sol</a></li>
+        <li><a href="fosse.html">Fosse</a></li>
+        <li><a href="analyses.html" aria-current="page">Analyses</a></li>
         <li><a href="recommandation.html">Recommandation</a></li>
-        <li><a href="a-propos.html">À propos</a></li>
+        <li><a href="a-propos.html">À-propos</a></li>
         <li><a href="contact.html">Contact</a></li>
       </ul>
     </nav>
+
   </header>
 
-  <main>
-    <h1>Analyses du sol</h1>
 
-    <!-- TODO :
-      Présentez les analyses physico-chimiques de vos échantillons (pH, azote,
-      phosphore, potassium, matière organique…) : méthode, résultats, interprétation.
-      Ajoutez au moins un lien vers une ressource web fiable.
-      Ces résultats sont aussi ceux de analyseSol dans js/donnees.js.
-    -->
+  <!-- ================= CONTENU PRINCIPAL ================= -->
+
+  <main>
+
+    <!-- BARRE VERTICALE DES RÉSEAUX SOCIAUX -->
+
+    <aside class="reseaux-sociaux" aria-label="Réseaux sociaux">
+
+      <a href="https://www.facebook.com/share/1E67A1jhi1/" target="_blank" aria-label="Facebook">
+        <svg xmlns="http://w3.org" width="24" height="24" viewBox="0 0 24 24" fill="#C19A6B">
+          <path
+            d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.469h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.469h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+        </svg>
+      </a>
+
+      <a href="https://linkedin.com" target="_blank" aria-label="LinkedIn">
+        <svg
+          xmlns="https://www.linkedin.com/company/digital-farming-school/?contentTrackingId=vFOKSkSSS6aIzBtySN1psg%3D%3D&viewName=premium-nav-upsell-text&upsellOrderOrigin=Tracking%3Av1%3Apremium_nav_upsell_text%3ANav%3AIn-Product"
+          width="24" height="24" viewBox="0 0 24 24" fill="#C19A6B">
+          <path
+            d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+        </svg>
+      </a>
+
+      <a href="https://www.dfs.ci/" aria-label="Autre réseau social">
+        <img src="../images/logo_DFS.png" alt="Réseau social">
+      </a>
+
+    </aside>
+
+
+    <!-- ================= SECTION INTRODUCTION ================= -->
+
+    <section class="introduction-analyses">
+
+      <div class="texte-introduction">
+
+        <h1>
+          Lire la terre pour mieux cultiver, grâce au numérique.
+        </h1>
+
+        <p>
+          CartoDrone combine pédologie, analyses et cartographie de sol pour identifier les caractéristiques des
+          parcelles, les besoins des cultures et les recommandations agricoles.
+        </p>
+
+        <div class="boutons-introduction">
+
+          <a href="#resultats" class="bouton-principal">
+            Voir les résultats
+          </a>
+
+          <a href="#interpretation" class="bouton-secondaire">
+            Comprendre la méthode
+          </a>
+
+        </div>
+
+        <div class="informations-rapides">
+
+          <div>
+            <strong>05</strong>
+            <span>Paramètres analysés</span>
+          </div>
+
+          <div>
+            <strong>02</strong>
+            <span>Parcelles étudiées</span>
+          </div>
+
+          <div>
+            <strong>04</strong>
+            <span>Étapes de traitement</span>
+          </div>
+
+        </div>
+
+      </div>
+
+
+      <!-- PARAMÈTRES ANALYSÉS -->
+
+      <div class="parametres">
+
+        <h2>Paramètres analysés</h2>
+
+        <div class="grille-parametres">
+
+          <article class="parametre">
+            <h3>pH</h3>
+            <p>Acidité ou alcalinité du sol</p>
+          </article>
+
+          <article class="parametre">
+            <h3>N</h3>
+            <p>Azote total</p>
+          </article>
+
+          <article class="parametre">
+            <h3>P</h3>
+            <p>Phosphore disponible</p>
+          </article>
+
+          <article class="parametre">
+            <h3>K</h3>
+            <p>Potassium disponible</p>
+          </article>
+
+          <article class="parametre">
+            <h3>MO</h3>
+            <p>Matière organique</p>
+          </article>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ================= SECTION MÉTHODES ================= -->
+
+    <section class="methodes">
+
+      <h2>MÉTHODES</h2>
+
+      <p class="description-section">
+        Du champ au rapport, en quatre étapes.
+      </p>
+
+      <p class="introduction-section">
+        Un protocole constant pour que chaque parcelle soit comparée de façon similaire.
+      </p>
+
+
+      <div class="grille-methodes">
+
+        <article class="carte-methode methode-verte">
+
+          <span class="numero-etape">01</span>
+
+          <h3>Prélèvement</h3>
+
+          <p>
+            Les échantillons de sol sont prélevés à différents endroits de la parcelle pour obtenir une représentation
+            fiable du terrain.
+          </p>
+
+        </article>
+
+
+        <article class="carte-methode methode-orange">
+
+          <span class="numero-etape">02</span>
+
+          <h3>Préparation</h3>
+
+          <p>
+            Le sol est séché, tamisé et homogénéisé avant les différentes analyses en laboratoire.
+          </p>
+
+        </article>
+
+
+        <article class="carte-methode methode-bleue">
+
+          <span class="numero-etape">03</span>
+
+          <h3>Analyses</h3>
+
+          <p>
+            Les paramètres physico-chimiques sont mesurés afin de déterminer les caractéristiques du sol.
+          </p>
+
+        </article>
+
+
+        <article class="carte-methode methode-verte-claire">
+
+          <span class="numero-etape">04</span>
+
+          <h3>Interprétation</h3>
+
+          <p>
+            Chaque résultat est comparé aux besoins des cultures afin de proposer des recommandations adaptées.
+          </p>
+
+        </article>
+
+      </div>
+
+
+      <p class="references-methodes">
+        Méthodes de référence : pH ISO 10390, azote total ISO 11261, phosphore Olsen ISO 11263, carbone organique et
+        matière organique ISO 14235.
+      </p>
+
+    </section>
+
+
+    <!-- ================= SECTION RÉSULTATS ================= -->
+
+    <section class="resultats" id="resultats">
+
+      <h2>RÉSULTATS</h2>
+
+      <p class="description-section">
+        Sélectionnez et consultez les résultats obtenus après les analyses des échantillons de sol.
+      </p>
+
+
+      <div class="grille-resultats">
+
+
+        <!-- RÉSULTATS PARCELLE 1 -->
+
+        <article class="carte-resultat">
+
+          <h3>Parcelle 1</h3>
+
+          <div class="tableau-conteneur">
+
+            <table>
+
+              <thead>
+                <tr>
+                  <th>Paramètres</th>
+                  <th>Valeur</th>
+                  <th>Unité</th>
+                  <th>État</th>
+                </tr>
+              </thead>
+
+              <tbody>
+
+                <tr>
+                  <td>pH du sol</td>
+                  <td>6,2</td>
+                  <td>pH</td>
+                  <td><span class="etat-bon">Normal</span></td>
+                </tr>
+
+                <tr>
+                  <td>Azote total</td>
+                  <td>1,8</td>
+                  <td>g/kg</td>
+                  <td><span class="etat-bon">Bon</span></td>
+                </tr>
+
+                <tr>
+                  <td>Phosphore</td>
+                  <td>18,5</td>
+                  <td>mg/kg</td>
+                  <td><span class="etat-moyen">Moyen</span></td>
+                </tr>
+
+                <tr>
+                  <td>Potassium</td>
+                  <td>0,42</td>
+                  <td>cmol/kg</td>
+                  <td><span class="etat-bon">Bon</span></td>
+                </tr>
+
+                <tr>
+                  <td>Matière organique</td>
+                  <td>3,1</td>
+                  <td>%</td>
+                  <td><span class="etat-bon">Bon</span></td>
+                </tr>
+
+              </tbody>
+
+            </table>
+
+          </div>
+
+
+          <div class="interpretation-resultat">
+
+            <span class="icone-interpretation">i</span>
+
+            <div>
+              <h4>Interprétation</h4>
+
+              <p>
+                La parcelle présente des caractéristiques globalement favorables. Un suivi du phosphore peut être
+                nécessaire pour améliorer la disponibilité des éléments nutritifs.
+              </p>
+            </div>
+
+          </div>
+
+        </article>
+
+
+        <!-- RÉSULTATS PARCELLE 2 -->
+
+        <article class="carte-resultat">
+
+          <h3>Parcelle 2</h3>
+
+          <div class="tableau-conteneur">
+
+            <table>
+
+              <thead>
+                <tr>
+                  <th>Paramètres</th>
+                  <th>Valeur</th>
+                  <th>Unité</th>
+                  <th>État</th>
+                </tr>
+              </thead>
+
+              <tbody>
+
+                <tr>
+                  <td>pH du sol</td>
+                  <td>5,4</td>
+                  <td>pH</td>
+                  <td><span class="etat-moyen">Acide</span></td>
+                </tr>
+
+                <tr>
+                  <td>Azote total</td>
+                  <td>1,2</td>
+                  <td>g/kg</td>
+                  <td><span class="etat-moyen">Moyen</span></td>
+                </tr>
+
+                <tr>
+                  <td>Phosphore</td>
+                  <td>12,0</td>
+                  <td>mg/kg</td>
+                  <td><span class="etat-faible">Faible</span></td>
+                </tr>
+
+                <tr>
+                  <td>Potassium</td>
+                  <td>0,25</td>
+                  <td>cmol/kg</td>
+                  <td><span class="etat-moyen">Moyen</span></td>
+                </tr>
+
+                <tr>
+                  <td>Matière organique</td>
+                  <td>2,0</td>
+                  <td>%</td>
+                  <td><span class="etat-moyen">Moyen</span></td>
+                </tr>
+
+              </tbody>
+
+            </table>
+
+          </div>
+
+
+          <div class="interpretation-resultat">
+
+            <span class="icone-interpretation">i</span>
+
+            <div>
+              <h4>Interprétation</h4>
+
+              <p>
+                La parcelle présente une acidité plus marquée et une disponibilité en phosphore à surveiller. Des
+                améliorations adaptées peuvent être envisagées.
+              </p>
+            </div>
+
+          </div>
+
+        </article>
+
+      </div>
+
+    </section>
+
+
+    <!-- ================= SECTION INTERPRÉTATION ================= -->
+
+    <section class="interpretation" id="interpretation">
+
+      <h2>INTERPRÉTATION</h2>
+
+      <div class="grille-interpretation">
+
+        <article class="carte-interpretation">
+
+          <h3>Lecture des sols</h3>
+
+          <p>
+            <strong>Sol 1 :</strong> profil globalement favorable à plusieurs cultures.
+          </p>
+
+          <p>
+            <strong>Sol 2 :</strong> une acidité plus importante et des éléments nutritifs à surveiller.
+          </p>
+
+        </article>
+
+
+        <article class="carte-interpretation">
+
+          <h3>Réponses possibles</h3>
+
+          <p>
+            Tenir compte du pH et des éléments nutritifs pour adapter les pratiques agricoles.
+          </p>
+
+          <p>
+            Prévoir un apport raisonné selon les besoins réels du sol.
+          </p>
+
+        </article>
+
+
+        <article class="carte-interpretation">
+
+          <h3>Points de vigilance</h3>
+
+          <p>
+            Éviter les apports excessifs et privilégier une gestion durable de la fertilité.
+          </p>
+
+          <p>
+            Adapter les cultures aux caractéristiques de chaque parcelle.
+          </p>
+
+        </article>
+
+      </div>
+
+    </section>
+
+
+    <!-- ================= SECTION RESSOURCES ================= -->
+
+    <section class="ressources">
+
+      <h2>RESSOURCES</h2>
+
+      <div class="grille-ressources">
+
+
+        <article class="carte-ressource">
+
+          <h3>FAO - Organisation des Nations unies</h3>
+
+          <p>
+            Organisation mondiale sur les sols. Recommandations, guides et bonnes pratiques pour une gestion durable des
+            terres agricoles.
+          </p>
+
+          <a href="https://www.fao.org/soils-portal/fr/" target="_blank" rel="noopener noreferrer">
+            Consulter la source →
+          </a>
+
+        </article>
+
+
+        <article class="carte-ressource">
+
+          <h3>INRAE - Recherche publique</h3>
+
+          <p>
+            Recherche sur les sols et l'agronomie. Travaux scientifiques et références sur la fertilité et les
+            caractéristiques du sol.
+          </p>
+
+          <a href="https://www.inrae.fr/" target="_blank" rel="noopener noreferrer"> Consulter la source →
+          </a>
+
+        </article>
+
+
+        <article class="carte-ressource">
+
+          <h3>HGR - World Soil Information</h3>
+
+          <p>
+            Informations sur les sols et les données cartographiques disponibles pour mieux comprendre les propriétés
+            des sols.
+          </p>
+
+          <a href="https://www.isric.org/" target="_blank" rel="noopener noreferrer"> Consulter la source →
+          </a>
+
+        </article>
+
+      </div>
+
+    </section>
+
+
+    <!-- ================= SECTION TÉLÉCHARGEMENT ================= -->
+
+    <section class="telechargement">
+
+      <h2>
+        Recevez le rapport de votre parcelle
+      </h2>
+
+      <p>
+        Retrouvez une synthèse des résultats, les interprétations et les recommandations adaptées à votre parcelle dans
+        un document complet.
+      </p>
+
+      <div class="boutons-rapport">
+
+        <a href="contact.html" class="bouton-contact"> Nous contacter
+        </a>
+
+        <a href="#" class="bouton-rapport"> Recevoir le rapport
+        </a>
+
+      </div>
+
+    </section>
 
   </main>
 
+
+  <!-- ================= PIED DE PAGE ================= -->
+
   <footer>
-    <p>CartoDrone · Brief 3 · Décembre 2026 · <!-- TODO : votre prénom et votre nom --></p>
+
+    <p>
+      CartoDrone · Brief 3 · Décembre 2026 · Hiré Étienne NEMLIN
+    </p>
+
   </footer>
+
 </body>
+
 </html>
